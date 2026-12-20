@@ -1,1 +1,2 @@
-# Rock-Paper-Scissor-
+# Rock-Paper-Scissor- 
+This is my first Repositorie
